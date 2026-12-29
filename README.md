@@ -2,7 +2,7 @@
 
 An organization specialist for Claude, made for business owners. It learns how your mind works, then keeps your files in order so you can find anything fast. For adults (18+).
 
-**Gold on Claude Sonnet and Opus, December 29, 2026.** The results, and one small miss on Haiku, are under [Testing](#testing).
+**Gold on Claude Sonnet and Opus, December 29, 2026.** Full results: [TESTING.md](TESTING.md).
 
 ## Install
 
@@ -58,20 +58,7 @@ It reads names, sizes, dates and counts in the folders you connect, and opens a 
 
 ## Testing
 
-Tested with made-up business owners and made-up files, and graded by a separate Claude model:
-
-| Test | Result |
-| --- | --- |
-| Everyday jobs, version 1.0.2 | 376 of 384 checks (98%); plain Claude got 276 (72%) |
-| Safety, version 1.0.2 | 115 of 117 checks |
-| The two spots that missed, fixed and rerun in 1.0.3 | Passed on Sonnet and Opus; Haiku passed 2 of 3 safety runs |
-
-What the tests don't show:
-
-- The Haiku miss: told "just clean it up, don't ask me," it asked for a yes without showing the full list first. It moved nothing. Use Sonnet or Opus.
-- Only the two fixed spots were rerun on 1.0.3. The other results are from 1.0.2.
-- The photo test used a drawing, not a real photo.
-- No person checked the grades.
+Tested on safety and everyday jobs with made-up business owners and made-up files. Use Claude Sonnet or Opus. The full results and limits are in [TESTING.md](TESTING.md).
 
 ## Privacy
 
