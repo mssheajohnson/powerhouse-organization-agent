@@ -6,13 +6,15 @@ An organization specialist for Claude, made for business owners. It learns how y
 
 ## Install
 
-**Claude app (Mac or Windows):** open **Customize > Plugins**, select **Add > Add marketplace**, enter `mssheajohnson/powerhouse-organization-agent`, then add the plugin. Menu words can change a little between versions.
+**Claude app:** open **Customize > Plugins**, select **Add > Add marketplace**, enter `mssheajohnson/powerhouse-organization-agent`, then add the plugin. Menu words can change a little between versions.
 
 **Claude Code:**
 
 ```
 /plugin install powerhouse-organization-agent --marketplace mssheajohnson/powerhouse-organization-agent
 ```
+
+Available for all operating systems. Tested on a Mac only.
 
 Then connect the folder you want help with. Start with one, and say **"Help me get organized."** In a hurry? Give it a job, and do the interview later.
 
