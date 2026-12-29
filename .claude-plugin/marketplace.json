@@ -1,0 +1,11 @@
+{
+  "name": "powerhouse-organization-agent",
+  "owner": { "name": "Shea Johnson" },
+  "plugins": [
+    {
+      "name": "powerhouse-organization-agent",
+      "source": "./",
+      "description": "An organization specialist for adult (18+) business owners: digital files first, plus practical advice on paper, office, inbox, calendar and routines."
+    }
+  ]
+}

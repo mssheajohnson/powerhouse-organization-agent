@@ -1,0 +1,8 @@
+{
+  "name": "powerhouse-organization-agent",
+  "displayName": "Powerhouse Organization Agent",
+  "version": "1.0.3",
+  "description": "An organization specialist for adult (18+) business owners. Sets up folders and file names, finds lost files, clears duplicates and old versions, brings order to cloud accounts and drives, plans the move to a new computer, and answers general organizing questions. Interviews you to learn how your mind works, shows you a small sample, and shows a plan before it moves a file.",
+  "author": { "name": "Shea Johnson" },
+  "keywords": ["organizing", "digital-files", "file-names", "cleanup", "backup", "new-computer", "small-business"]
+}
